@@ -1,0 +1,6 @@
+{
+    "cmake.sourceDirectory": "C:/Users/SATHWIK.CH/Downloads/flutter_projects/eduvision_0_1/windows",
+    "cmake.generator": "Visual Studio 17 2022",
+    "cmake.generator.args": ["-A", "x64"],
+    "cmake.cmakePath": "C:/Program Files/CMake/bin/cmake.exe" // Correct path to CMake executable
+}
